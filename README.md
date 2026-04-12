@@ -1,85 +1,97 @@
 <div align="center">
 
-# Hey there 👋 I'm Baixiaochun
+# Baixiaochun
 
-**`AI Agent Builder | Full-Stack Learner | Open Source Explorer`**
+**AI Agent Developer & Open Source Contributor**
 
 [![GitHub](https://img.shields.io/badge/GitHub-Bingtagui404-181717?style=flat-square&logo=github)](https://github.com/Bingtagui404)
-[![Location](https://img.shields.io/badge/📍-Dalian,%20China-blue?style=flat-square)]()
+[![Location](https://img.shields.io/badge/Dalian,%20China-blue?style=flat-square)]()
 
 </div>
 
 ---
 
-### 🧠 About Me
+### About
 
-```python
-class Baixiaochun:
-    role      = "CS Student @ DLNU"
-    focus     = "AI Agent Development"
-    learning  = ["ReAct Pattern", "LangGraph", "MCP Protocol"]
-    goal      = "Build RepoAgent — an AI that reads, fixes, tests, and patches code"
-```
-
-- 🔭 正在执行 **12 周 AI Agent 开源破局路线**
-- 🛠️ 刚用裸 SDK 手写了第一个 ReAct Agent（无框架，纯手搓）
-- 🎯 终极目标：打造 **RepoAgent** — 一个能对代码仓库执行读代码→定位问题→修改→跑测试→生成补丁闭环的 AI Agent
-- 🌱 信条：**手写优先，框架在后**
+专注 AI Agent 架构设计与工程实现。对主流开源 Coding Agent 的核心架构有深入理解，包括 Agent 主循环、工具系统、上下文管理、安全沙盒、多 Provider 适配等关键模块。活跃的开源贡献者，持续向社区项目提交 PR。
 
 ---
 
-### ⚡ Tech Stack
+### Skills
 
 <div align="center">
 
+**AI Agent**
+
+![Agent Architecture](https://img.shields.io/badge/Agent_Architecture-000?style=for-the-badge)
+![Tool System](https://img.shields.io/badge/Tool_System-000?style=for-the-badge)
+![Context Management](https://img.shields.io/badge/Context_Management-000?style=for-the-badge)
+![MCP Protocol](https://img.shields.io/badge/MCP_Protocol-000?style=for-the-badge)
+![Multi Provider](https://img.shields.io/badge/Multi_Provider-000?style=for-the-badge)
+
 **Languages**
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Rust](https://img.shields.io/badge/Rust_(Reading)-DEA584?style=for-the-badge&logo=rust&logoColor=black)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 
 **Frontend**
 
-![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?style=for-the-badge&logo=vuedotjs&logoColor=white)
 ![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
+![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?style=for-the-badge&logo=vuedotjs&logoColor=white)
 
-**Backend & Tools**
+**Backend & Infra**
 
 ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Bun](https://img.shields.io/badge/Bun-000?style=for-the-badge&logo=bun&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
 **AI / LLM**
 
 ![Anthropic](https://img.shields.io/badge/Anthropic_SDK-191919?style=for-the-badge&logo=anthropic&logoColor=white)
-![Claude](https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&logo=anthropic&logoColor=white)
+![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&logo=anthropic&logoColor=white)
+![Vercel AI SDK](https://img.shields.io/badge/Vercel_AI_SDK-000?style=for-the-badge&logo=vercel&logoColor=white)
 
 </div>
 
 ---
 
-### 📌 Featured Projects
+### What I Know About Agent Internals
+
+不只是调 API，而是理解 Agent 引擎内部的设计决策：
+
+- **Core Loop** — 入口解析、Turn 循环、流式响应处理、错误恢复与自愈
+- **Tool System** — 工具注册/分发/权限门控、Diff 补丁系统、代码搜索工具优化
+- **Context Management** — 消息历史压缩/截断策略、Prompt Caching、指令分层注入
+- **Security** — 命令执行沙盒、文件系统权限隔离、用户确认机制
+- **Provider Abstraction** — 多模型适配层设计、流式协议差异处理、错误归一化
+- **MCP Integration** — 多传输层（stdio/SSE/WS）、OAuth 认证、工具动态发现
+
+---
+
+### Projects
 
 | Project | Description | Tech |
 |---------|-------------|------|
-| [**Agent-try**](https://github.com/Bingtagui404/Agent-try) | 🤖 手写 ReAct Agent — 12 周 AI Agent 路线第一周产出 | `Python` `Anthropic SDK` |
-| [**hospital-registration-system**](https://github.com/Bingtagui404/hospital-registration-system) | 🏥 门诊挂号管理系统（课程设计） | `Spring Boot` `Vue 3` `MySQL` |
+| [**Agent-try**](https://github.com/Bingtagui404/Agent-try) | 从零手写 ReAct Agent，不依赖框架，理解 Agent 循环本质 | `Python` `Anthropic SDK` |
+| [**Super-class-table**](https://github.com/Bingtagui404/Super-class-table) | 大连民族大学课表导入 Android App，教务系统一键导课 | `Android` `Kotlin` |
+| [**hospital-registration-system**](https://github.com/Bingtagui404/hospital-registration-system) | 门诊挂号管理系统，前后端分离全栈项目 | `Spring Boot` `Vue 3` `MySQL` |
 
 ---
 
-### 🗺️ Roadmap (12-Week AI Agent Journey)
+### Open Source
 
-```
-Week 1  ✅ 手写 ReAct Agent（裸 SDK，无框架）
-Week 2-3   引入 LangGraph 做可控编排
-Week 3-4   学 MCP，用 FastMCP 写 MCP Server
-Week 6-7   前端面板（WebSocket + 流式输出 + diff 渲染）
-Final      RepoAgent — 全栈 AI Agent 产品
-```
+活跃参与多个开源项目，涵盖 AI Agent、开发工具、Web 框架等领域：
+
+- 通过 fork → 阅读源码 → 提交 PR 的方式参与贡献
+- 累计 fork 并研究了 50+ 个开源项目
+- 重点关注 AI Coding Agent 方向（Gemini CLI、OpenCode 等）
 
 ---
 
-### 📊 GitHub Stats
+### Stats
 
 <div align="center">
 
@@ -92,6 +104,8 @@ Final      RepoAgent — 全栈 AI Agent 产品
 
 <div align="center">
 
-*"手写优先，框架在后。先理解本质，再拥抱抽象。"*
+*Open to AI Agent / Full-Stack / LLM Application development roles.*
+
+*Feel free to reach out.*
 
 </div>
